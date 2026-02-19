@@ -1,3 +1,6 @@
+![image alt](https://github.com/MAUZZAM123/Dairy-Sales-Analysis-Dashboard/blob/a9d452fca0a08912058622aef242a122ce651c3e/Screenshot%202026-02-19%20193250.png)
+
+
 # Dairy-Sales-Analysis-Dashboard
 
 
@@ -33,6 +36,3 @@ Land Area Distribution
 Sales Channel Count
 Storage Count by Product
 Average Expiry Date by Product
-
-
-![image alt](https://github.com/MAUZZAM123/Dairy-Sales-Analysis-Dashboard/blob/a9d452fca0a08912058622aef242a122ce651c3e/Screenshot%202026-02-19%20193250.png)
